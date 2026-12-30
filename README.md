@@ -3,7 +3,7 @@ Batman Mod Repo for the Minecraft Mod I made for Hackcraft
 Since I doubt, Modrinth will have accepted my Mod by the end of today, i'll leave the .jar file here for download if you can still review it. 
 If not it was fun to get on again it what it is. 🦇
 
-Most of the statements are provided on the Modrinth page at https://modrinth.com/mod/darknight-lancevt if you are not able to reach that page the text is below and all images are available as files and screenshots in the repo.
+Most of the statements are provided on the Modrinth page at https://modrinth.com/mod/darknight-lancevt if you are not able to reach that page the text is below and all images are available as files and screenshots in the repo. And also CurseForge but I wasn't able to put the link on HackCraft since I didn't know if it was allowed or not so here, https://www.curseforge.com/minecraft/modpacks/darknight/preview.
 
 Description provided: 
 The Darknight Mod is a Batman Mod focused on adding a Batsuit and some of his abilities from differnet iterations of Batman from TAS to Arkham.
